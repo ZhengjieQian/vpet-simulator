@@ -1,0 +1,41 @@
+{
+  "id": "mochi-demo",
+  "name": "Mochi Demo Skin",
+  "animations": {
+    "idle": {
+      "fps": 3,
+      "frames": [
+        "/pets/mochi/idle-1.svg",
+        "/pets/mochi/idle-2.svg"
+      ]
+    },
+    "walk": {
+      "fps": 6,
+      "frames": [
+        "/pets/mochi/walk-1.svg",
+        "/pets/mochi/walk-2.svg"
+      ]
+    },
+    "sleep": {
+      "fps": 2,
+      "frames": [
+        "/pets/mochi/sleep-1.svg",
+        "/pets/mochi/sleep-2.svg"
+      ]
+    },
+    "seek": {
+      "fps": 6,
+      "frames": [
+        "/pets/mochi/seek-1.svg",
+        "/pets/mochi/seek-2.svg"
+      ]
+    },
+    "happy": {
+      "fps": 5,
+      "frames": [
+        "/pets/mochi/happy-1.svg",
+        "/pets/mochi/happy-2.svg"
+      ]
+    }
+  }
+}
